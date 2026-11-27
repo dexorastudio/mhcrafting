@@ -2,5 +2,7 @@
   "name": "M&H Crafting | Personalized Handmade Pens & Gifts",
   "description": "Discover handmade customized thread pens by M&H Crafting. Personalized with your name, your style, and made with love in Karachi, Pakistan.",
   "requestFramePermissions": [],
-  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
 }
